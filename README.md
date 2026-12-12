@@ -1,4 +1,3 @@
-<img width="6120" height="8160" alt="after 4" src="https://github.com/user-attachments/assets/73c95d5d-2712-4841-a375-58d9a7d892d0" />
 # OpenWaveRender for GIMP 3.2+
 
 Scanline, wave displacement, and CRT/circuit-bent distortion plugin for **GIMP 3.2+** written in Python (`GObject Introspection` + `NumPy`) with real-time canvas preview.
