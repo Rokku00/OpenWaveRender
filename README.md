@@ -17,7 +17,7 @@ Scanline, wave displacement, and CRT/circuit-bent distortion plugin for **GIMP 3
 
 ## Installation (Linux)
 
-1. Download the latest release.
+1. Download the latest [release](https://github.com/Rokku00/OpenWaveRender/releases/tag/Releases/openwaverender.py).
 2. Place in "/.config/GIMP/3.2/plug-ins/openwaverender"
 3. You will find it in Filters -> Distorts -> OpenWaveRender
 3. Enjoy ^^
