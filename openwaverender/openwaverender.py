@@ -14,6 +14,8 @@ from gi.repository import Gegl
 gi.require_version('Gtk', '3.0')
 from gi.repository import Gtk
 from gi.repository import GLib
+gi.require_version('Gdk', '3.0')
+from gi.repository import Gdk
 
 try:
     import numpy as np
@@ -229,6 +231,8 @@ def process_openwaverender_fallback(raw_bytes, width, height, p):
 class OpenWaveRenderDialog(GimpUi.Dialog):
     def __init__(self, params, on_preview_callback):
         super().__init__(title="OpenWaveRender — Scanline & Wave Distortion", use_header_bar=True)
+        self.set_type_hint(Gdk.WindowTypeHint.DIALOG)
+        self.set_keep_above(True)
         self.params = dict(params)
         self.widgets = {}
         self._updating_preset = False
