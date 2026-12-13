@@ -15,11 +15,11 @@ Scanline, wave displacement, and CRT/circuit-bent distortion plugin for **GIMP 3
 
 | Original | Result 1 | Result 2 |
 | :---: | :---: | :---: |
-| <img src="screenshots/before%201.jpg" width="260" alt="before 1"> | <img src="screenshots/after%201.jpg" width="260" alt="after 1"> | <img src="screenshots/after%202.jpg" width="260" alt="after 2"> |
+| <img src="screenshots/before%201.jpeg" width="260" alt="before 1"> | <img src="screenshots/after%201.jpeg" width="260" alt="after 1"> | <img src="screenshots/after%202.jpeg" width="260" alt="after 2"> |
 
 | Original | Result 1 | Result 2 |
 | :---: | :---: | :---: |
-| <img src="screenshots/before%202.jpg" width="260" alt="before 2"> | <img src="screenshots/after%203.jpg" width="260" alt="after 3"> | <img src="screenshots/after%204.jpg" width="260" alt="After 4"> |
+| <img src="screenshots/before%202.jpg" width="260" alt="before 2"> | <img src="screenshots/after%203.jpeg" width="260" alt="after 3"> | <img src="screenshots/after%204.jpeg" width="260" alt="After 4"> |
 
 ## Requirements
 - **GIMP 3.2** or newer (with Python 3 GI bindings enabled)
